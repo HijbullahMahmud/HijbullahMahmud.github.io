@@ -18,6 +18,6 @@ A standalone, responsive static portfolio written in HTML, CSS and JavaScript. I
 - Replace the portrait at `assets/hijbullah.jpg`.
 - Keep the `.nojekyll` file for standard static hosting.
 
-The design includes responsive layouts, light and dark themes, scroll-reveal animation with support for reduced motion, a project category filter, email copying, and keyboard-accessible navigation. The project illustrations are representative designs, not app screenshots. The portfolio uses the old résumé as its factual source; verify current job status and product metrics before public publication. Private residential address and phone numbers are not included.
+The design includes responsive layouts, light and dark themes, scroll-reveal animation with support for reduced motion, a project category filter, email copying, and keyboard-accessible navigation. The project illustrations are representative designs, not app screenshots. The portfolio uses the old résumé as its factual source; verify current job status and product metrics before public publication. Private residential address is not included; the two mobile contact numbers are displayed in the contact section at the owner's request.
 
 No API keys, tokens, account credentials or old résumé PDF are included in this repository.
